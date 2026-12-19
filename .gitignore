@@ -21,3 +21,6 @@ Homestead.json
 Homestead.yaml
 Thumbs.db
 config.bat
+
+# never reintroduce startup dropper
+/init
